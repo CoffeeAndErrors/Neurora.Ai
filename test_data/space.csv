@@ -1,0 +1,5 @@
+mission_day,power_bus_pct,thruster_load_pct,anomaly_count,attitude_error_deg,system_anomaly_score
+1,98,45,0,0.1,2.1
+2,95,65,1,0.5,5.5
+3,88,85,3,1.2,8.4
+4,96,50,0,0.2,2.5

@@ -1,0 +1,5 @@
+mission_day,heart_rate_bpm,hrv_ms,reaction_time_ms,sleep_deficit_hrs,crew_stress_score
+1,75,45,210,0.5,3.2
+2,80,40,220,1.5,4.5
+3,85,35,240,2.5,7.1
+4,78,42,215,1.0,3.8
